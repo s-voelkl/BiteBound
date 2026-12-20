@@ -54,7 +54,7 @@
 }
 
 % TODO FOR PUBLICATION: Update date, title
-\markboth{TECHNICAL REPORT, JULY 2026}
+\markboth{TECHNICAL REPORT, DECEMBER 2026}
 {Völkl \MakeLowercase{\textit{et al.}}: BiteBound: A Dual-Core ESP32-S3 Architecture for a Real-Time Tilt-Controlled IoT Game}
 
 \maketitle
@@ -74,7 +74,7 @@
 
 \begin{IEEEkeywords}
     % Android, Arduino, ESP32-S3, FreeRTOS, IMU, IoT Game, MQTT, Node-RED
-    Android, Embedded Systems, ESP32-S3, Inertial Measurement Unit (IMU), MQTT, Node-RED, Real-Time Rendering, Internet of Things (IoT)
+    Android, Embedded Systems, ESP32-S3, Inertial Measurement Unit (IMU), Internet of Things (IoT), MQTT, Node-RED, Real-Time Rendering
 \end{IEEEkeywords}
 
 
@@ -88,16 +88,9 @@
 Tilt-controlled games are a compelling demonstrator for these constraints, as they couple a high-frequency sensor, physics, and rendering loop with continuous bidirectional data exchange. BiteBound instantiates this scenario on a Waveshare ESP32-S3-Touch-LCD-1.69 board, running a dual-core FreeRTOS firmware~\cite{freertos2026esp32} that isolates the \SI{50}{\hertz} game loop from the MQTT network stack~\cite{hivemq2026}. Two companion interfaces, a native Kotlin Android application~\cite{kotlin2026} and a Node-RED dashboard~\cite{nodeRED}, provide remote monitoring and control, together forming a complete end-to-end embedded IoT system. 
 The source code and documentation for the BiteBound project are publicly available on GitHub~\cite{bitebound2026github}.
 
-\begin{figure}[htb]
-    \centering
-    \includegraphics[width=0.6\linewidth]{../assets/logo/logo_cut.png}
-    \caption{BiteBound Project Logo in a bakery theme. Designed by Simon Völkl.}
-    \label{fig:logo}
-\end{figure}
-
 \subsection{Mission Statement}
 \label{subsec:mission_statement}
-The objective of the BiteBound project is to implement a highly responsive, low-latency gaming platform demonstrating efficient multi-core task scheduling on resource-constrained hardware. Centered on a playful, bakery-themed aesthetic and visual identity (see~\Cref{fig:logo}), the system requires navigating a virtual cherry (ball) through procedural mazes. The main technical challenge is maintaining a stable, high-frame-rate rendering pipeline alongside bi-directional MQTT communication, supported by native Android and Node-RED dashboards to deliver a unified, multi-platform user experience.
+The objective of the BiteBound project is to implement a highly responsive, low-latency gaming platform demonstrating efficient multi-core task scheduling on resource-constrained hardware. Centered on a playful, bakery-themed aesthetic and visual identity, the system requires navigating a virtual cherry (ball) through procedural mazes. The main technical challenge is maintaining a stable, high-frame-rate rendering pipeline alongside bi-directional MQTT communication, supported by native Android and Node-RED dashboards to deliver a unified, multi-platform user experience.
 
 \subsection{Document Structure}
 \label{subsec:document_structure}
@@ -448,6 +441,7 @@ Finally, this technical report will be formatted into a scientific paper suitabl
 % page end cleanly at the same height. Uncomment as soon as the text is finished!
 \balance 
 \bibliographystyle{IEEEtran}
+% \sloppy
 \bibliography{references}
 
 \end{document}
